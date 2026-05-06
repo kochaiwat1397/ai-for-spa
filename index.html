@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AmIgo Financial Target Demo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">AmIgo Quick-Win Demo</span>
+          <h1>Consolidated financial steering for five energy sister companies</h1>
+          <p>
+            Mock data for coal mining, thermal power, gas, renewables, and integrated energy
+            services. The demo consolidates baseline performance, simulates next-year scenarios,
+            and recommends capital allocation options to support EBITDA target setting.
+          </p>
+        </div>
+        <div class="hero-meta">
+          <div class="hero-card">
+            <span>Autonomy</span>
+            <strong>L1 Advisory</strong>
+            <p>Interpretation and recommendation only. No execution.</p>
+          </div>
+          <div class="hero-card">
+            <span>Management question</span>
+            <strong>What EBITDA growth is credible next year?</strong>
+            <p>With scenario rationale, gap-to-target view, and portfolio levers.</p>
+          </div>
+        </div>
+      </header>
+
+      <main class="grid">
+        <section class="panel panel-wide">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">Group Overview</span>
+              <h2>Current-year consolidated baseline</h2>
+            </div>
+          </div>
+          <div id="overviewCards" class="cards"></div>
+          <div class="company-table-wrap">
+            <table class="company-table">
+              <thead>
+                <tr>
+                  <th>Company</th>
+                  <th>Business</th>
+                  <th>Revenue</th>
+                  <th>EBITDA</th>
+                  <th>Margin</th>
+                  <th>Capex</th>
+                  <th>Strategic role</th>
+                </tr>
+              </thead>
+              <tbody id="companyTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel control-panel">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">Scenario Input</span>
+              <h2>Next-year assumptions</h2>
+            </div>
+            <div class="pill-row">
+              <button class="preset-btn" data-preset="base">Base</button>
+              <button class="preset-btn" data-preset="upside">Upside</button>
+              <button class="preset-btn" data-preset="downside">Downside</button>
+            </div>
+          </div>
+          <div id="controls" class="controls"></div>
+        </section>
+
+        <section class="panel">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">Projected View</span>
+              <h2>Scenario outcome</h2>
+            </div>
+          </div>
+          <div id="scenarioCards" class="cards compact"></div>
+          <div class="chart-block">
+            <div class="chart-header">
+              <h3>Segment EBITDA mix</h3>
+              <span id="mixLabel"></span>
+            </div>
+            <div id="mixBars" class="mix-bars"></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">Target Bridge</span>
+              <h2>What moves the result</h2>
+            </div>
+          </div>
+          <div id="bridgeList" class="bridge-list"></div>
+        </section>
+
+        <section class="panel panel-wide">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">Optimization</span>
+              <h2>Recommended portfolio levers</h2>
+            </div>
+          </div>
+          <div class="opt-layout">
+            <div>
+              <div id="optimizationSummary" class="summary-card"></div>
+              <div id="optimizationList" class="optimization-list"></div>
+            </div>
+            <div>
+              <div id="managementNarrative" class="narrative-card"></div>
+              <div id="decisionMemory" class="memory-card"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
